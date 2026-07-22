@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+artifacts/*.joblib
+artifacts/*.json
+outputs/*.csv
+outputs/*.json
+outputs/*.png
+data/*.csv
+!sample_data/*.csv
+.DS_Store

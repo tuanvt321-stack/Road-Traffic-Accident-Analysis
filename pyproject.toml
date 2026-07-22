@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "road-traffic-accident-analysis"
+version = "1.0.0"
+description = "STATS19 road collision severity analysis using statistics, logistic regression and random forest"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Phan Dinh Anh Tuan"}]
+dependencies = [
+  "pandas>=2.1",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "matplotlib>=3.8",
+  "scikit-learn>=1.4",
+  "joblib>=1.3"
+]
+
+[project.scripts]
+road-accident-analysis = "road_accident_analysis.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

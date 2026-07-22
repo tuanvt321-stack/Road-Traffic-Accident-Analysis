@@ -1,0 +1,9 @@
+Project Title:
+Road Traffic Accident Analysis
+
+Project Objective:
+To analyze the 2024 Great Britain STATS19 road collision dataset, identify temporal, road, environmental and geographic factors associated with severe accidents, and compare Logistic Regression and Random Forest models for predicting collision severity.
+
+Links (after uploading this folder to GitHub):
+- GitHub repository: paste your repository URL here
+- Official dataset: https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2024.csv
